@@ -18,4 +18,4 @@ Au début, l'atelier peut paraître assez vide, et c'est normal : vous n'avez pa
 
 ## Pour aller plus loin
 Maintenant que vous êtes familiarisés avec l'interface, nous allons pouvoir commencer à parler composants. La suite de la documentation se trouve ici :
-[[Manipulation des composants]](https://github.com/touchard-trophees-nsi/trophees-nsi/wiki/Manipulation-des-composants)
+[[Manipulation des composants]](https://github.com/touchard-trophees-nsi/trophees-nsi/wiki/Manipulation-des-composants).
