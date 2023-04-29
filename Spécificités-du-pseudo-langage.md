@@ -40,4 +40,4 @@ Ensuite, dans la console, copiez-collez le code suivant avec Ctrl+V (attention, 
 ```
 
 ## Pour finir
-Vous possédez désormais les compétences suffisantes pour créer tout et n'importe quoi avec Micro Gadgets. Vous pouvez aussi prendre exemple sur l'appareil intégré au logiciel (_Charger un appareil > Snake_). Il ne vous reste plus qu'à apprendre à partager vos appareils avec d'autres personnes : [Import/Export d'appareils]
+Vous possédez désormais les compétences suffisantes pour créer tout et n'importe quoi avec Micro Gadgets. Vous pouvez aussi prendre exemple sur l'appareil intégré au logiciel (_Charger un appareil > Snake_). Il ne vous reste plus qu'à apprendre à partager vos appareils avec d'autres personnes : [[Import/Export d'appareils]](https://github.com/touchard-trophees-nsi/trophees-nsi/wiki/Import-et-Export-d'appareils).
