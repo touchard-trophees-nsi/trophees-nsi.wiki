@@ -1,5 +1,5 @@
 ## Ajout de nouveaux composants
-Une fois dans l'atelier, cliquez sur le deuxième bouton en partant de la gauche afin d'ouvrir la fenêtre d'**ajout des composants**. Vous avez ensuite le choix d'ajouter différents composants plus ou moins optionnels à l'atelier.
+Une fois dans l'atelier, cliquez sur le deuxième bouton de la barre du haut en partant de la gauche afin d'ouvrir la fenêtre d'**ajout des composants**. Vous avez ensuite le choix d'ajouter différents composants plus ou moins optionnels à l'atelier.
 
 Cliquez par exemple sur le premier composant "PCB" (qui signifie _Printed Circuit Board_, ou _circuit imprimé_ en français). Il apparaît en haut à gauche de l'atelier, et vous pouvez le déplacer en le glissant avec la souris. Placez-le au centre de l'atelier. Maintenant, supposons qu'il est trop petit et que vous voulez l'agrandir. Il suffit de faire un clique droit ; là, plusieurs options assez explicites apparaissent (**Supprimer** et **Tourner** parlent d'elles-mêmes). Celle qui nous intéresse est la troisième option, le bouton **Propriétés**. Ignons pour le moment les champs **ID interne** et **couleur d'affichage**. Nous pouvons renseigner une nouvelle dimension pour notre circuit imprimé, et cliquer sur **Sauvegarder**.
 
