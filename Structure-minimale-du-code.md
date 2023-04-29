@@ -21,4 +21,4 @@ La structure minimale d'un code destiné au CPU est donc de la forme :
 
 ## Pour aller plus loin
 Maintenant que vous savez structurer votre code, nous allons pouvoir découvrir plus en détail le pseudo-langage. La suite de la documentation se trouve ici :
-[Spécificités du pseudo-langage]
+[[Spécificités du pseudo-langage]](https://github.com/touchard-trophees-nsi/trophees-nsi/wiki/Sp%C3%A9cificit%C3%A9s-du-pseudo-langage).
