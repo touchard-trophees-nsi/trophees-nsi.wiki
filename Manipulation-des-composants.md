@@ -15,4 +15,4 @@ En fonction du type de composant, la fenêtre de propriétés de ce dernier (ouv
 
 ## Pour aller plus loin
 Maintenant que vous savez manipuler les composants, nous allons pouvoir nous intéresser au code. La suite de la documentation se trouve ici :
-[Structure minimale du code]
+[[Structure minimale du code]](https://github.com/touchard-trophees-nsi/trophees-nsi/wiki/Structure-minimale-du-code).
